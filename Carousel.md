@@ -2,6 +2,8 @@
 
 `Carousel` is a SwiftUI component used to display a horizontal scrolling list of images with smooth automatic transitions.
 
+[![](https://github.com/tolunaykan/SwiftFast/blob/main/images/carousel.mov)](https://github.com/tolunaykan/SwiftFast/blob/main/images/carousel.mov)
+
 ## Features
 
 - **Images**: Takes an array of image names to display.
